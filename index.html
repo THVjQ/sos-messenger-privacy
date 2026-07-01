@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy — SOS Pos Messenger</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #ffffff;
+      padding: 40px 20px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 2rem; margin-bottom: 6px; color: #c0392b; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 36px; }
+    h2 { font-size: 1.2rem; margin-top: 32px; margin-bottom: 10px; color: #222; }
+    p, li { margin-bottom: 10px; }
+    ul { padding-left: 22px; }
+    a { color: #c0392b; }
+    .contact-box {
+      margin-top: 40px;
+      padding: 18px 22px;
+      background: #fdf3f3;
+      border-left: 4px solid #c0392b;
+      border-radius: 4px;
+    }
+    .contact-box p { margin: 0; }
+    footer { margin-top: 60px; font-size: 0.82rem; color: #999; text-align: center; }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">
+    App: <strong>SOS Pos Messenger</strong> &nbsp;|&nbsp;
+    Package: <code>com.thvjq.sosmessager</code> &nbsp;|&nbsp;
+    Effective date: <strong>1 July 2026</strong>
+  </p>
+
+  <p>
+    SOS Phone Repairs ("we", "us", or "our") operates the SOS Pos Messenger Android
+    application. This Privacy Policy explains what information the app collects, how it
+    is used, and the choices you have. By installing or using SOS Pos Messenger you
+    agree to these terms.
+  </p>
+
+  <h2>1. Information We Collect</h2>
+  <p>
+    SOS Pos Messenger is a <strong>local-first</strong> SMS/MMS client. It reads and
+    writes messages through Android's standard Telephony provider and does not operate
+    its own cloud database. Specifically, the app accesses:
+  </p>
+  <ul>
+    <li>
+      <strong>SMS &amp; MMS messages</strong> — to display your conversations, compose
+      new messages, and send/receive SMS and MMS on your behalf. All message data
+      remains on-device inside the Android Telephony database controlled by Android
+      itself.
+    </li>
+    <li>
+      <strong>Contacts</strong> — to display contact names and photos alongside phone
+      numbers in the conversation list. Contact data is read locally and never uploaded.
+    </li>
+    <li>
+      <strong>Camera &amp; Microphone</strong> — to let you capture photos/videos or
+      record voice messages that you choose to attach to an MMS. Media files are only
+      processed locally or sent to the recipient via your carrier's MMS gateway.
+    </li>
+    <li>
+      <strong>Storage / Media</strong> — to attach files from your device and to save
+      received media to your gallery.
+    </li>
+    <li>
+      <strong>Phone state</strong> — to read the device's phone number so the app can
+      identify your SIM and select the correct SIM for sending.
+    </li>
+    <li>
+      <strong>Notifications</strong> — to alert you to new incoming messages.
+    </li>
+  </ul>
+
+  <h2>2. SMS Bridge (Optional Feature)</h2>
+  <p>
+    SOS Pos Messenger includes an optional <em>SMS Bridge</em> feature that lets an
+    authorised desktop browser send SMS messages through the app. When this feature is
+    enabled:
+  </p>
+  <ul>
+    <li>
+      The app connects to a <strong>private server URL you configure</strong> (typically
+      a self-hosted or ngrok-tunnelled instance you control).
+    </li>
+    <li>
+      Messages are encrypted end-to-end using ECIES P-256 key exchange and
+      AES-256-GCM before leaving the device.
+    </li>
+    <li>
+      No message content is stored on any server operated by SOS Phone Repairs.
+    </li>
+    <li>
+      The bridge feature is <strong>off by default</strong> and requires you to
+      explicitly enter a server URL and API key.
+    </li>
+  </ul>
+
+  <h2>3. How We Use Information</h2>
+  <p>
+    All data accessed by SOS Pos Messenger is used exclusively to provide the
+    messaging features you initiate. We do not:
+  </p>
+  <ul>
+    <li>Sell, rent, or share your personal data with third parties.</li>
+    <li>Transmit your contacts, SMS history, or media to our servers.</li>
+    <li>Use your data for advertising or profiling purposes.</li>
+    <li>Collect analytics or crash telemetry beyond what Android/Google Play provides.</li>
+  </ul>
+
+  <h2>4. Data Storage and Security</h2>
+  <p>
+    All personal data (messages, contacts, media) is stored locally on your Android
+    device within the standard Android Telephony and Contacts databases, protected by
+    Android's built-in security model (encryption-at-rest on Android 7+). User
+    preferences specific to SOS Pos Messenger are stored in
+    <code>SharedPreferences</code> and remain on-device.
+  </p>
+
+  <h2>5. Third-Party Services</h2>
+  <p>
+    The app does not integrate any third-party analytics SDKs, advertising networks, or
+    social-media SDKs. MMS messages are delivered via your mobile carrier's standard
+    MMSC gateway, subject to your carrier's own privacy policy.
+  </p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>
+    SOS Pos Messenger is not directed at children under 13. We do not knowingly collect
+    personal information from children.
+  </p>
+
+  <h2>7. Changes to This Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time. Any changes will be reflected
+    by an updated "Effective date" at the top of this page. Continued use of the app
+    after changes constitutes your acceptance of the revised policy.
+  </p>
+
+  <h2>8. Your Rights</h2>
+  <p>
+    Because SOS Pos Messenger stores data exclusively on your device, you can delete
+    all app data at any time via <strong>Settings &rarr; Apps &rarr; SOS Pos Messenger
+    &rarr; Clear Data</strong>. This removes all locally stored preferences. Your SMS
+    and contact data are managed by Android; you can delete individual conversations
+    or contacts directly within the app or Android's built-in apps.
+  </p>
+
+  <div class="contact-box">
+    <h2 style="margin-top:0;">Contact Us</h2>
+    <p>
+      If you have questions or concerns about this Privacy Policy, please contact us:
+    </p>
+    <p>
+      <strong>SOS Phone Repairs</strong><br/>
+      Sydney, New South Wales, Australia<br/>
+      Email: <a href="mailto:claude.plant271@passmail.net">claude.plant271@passmail.net</a>
+    </p>
+  </div>
+
+  <footer>
+    &copy; 2026 SOS Phone Repairs &mdash; All rights reserved.
+  </footer>
+
+</body>
+</html>
